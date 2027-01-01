@@ -506,16 +506,23 @@ function initHero(canvas) {
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.8));
 
   const scene = new THREE.Scene();
-  // Camera looks straight at an upright can.
-  const camera = new THREE.PerspectiveCamera(28, 1, 0.1, 60);
-  camera.position.set(0, 1.12, 5.0);
-  camera.lookAt(0, 1.12, 0);
+  // Camera positioned back and slightly elevated so the whole tumbler, davara,
+  // frothy coffee surface, and steam sit cleanly inside the frame without clipping.
+  const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 60);
+  camera.position.set(0, 2.45, 7.2);
+  camera.lookAt(0, 1.22, 0);
 
   const env = makeEnvironment(renderer);
 
   const can = new THREE.Group();
   can.position.set(0, 0, 0);
   scene.add(can);
+
+  // Davara (saucer) underneath the steel tumbler.
+  const davaraMat = steelMaterial(env, 1.15);
+  const davara = new THREE.Mesh(lathe(davaraPoints(1.36, 0.32, 0.045, 0.86, 0.05), 96), davaraMat);
+  davara.position.y = 0;
+  can.add(davara);
 
   // Tumbler: thin steel shell, rolled rim, inner wall.
   const H = 2.35;
@@ -533,23 +540,23 @@ function initHero(canvas) {
   ];
   const tumblerMat = steelMaterial(env, 1.22);
   const tumbler = new THREE.Mesh(lathe(tumblerPts, 128), tumblerMat);
-  tumbler.position.y = 0.02;
+  tumbler.position.y = 0.05;
   can.add(tumbler);
 
   // Coffee surface inside the tumbler.
   const coffeeMat = coffeeMaterial(0.47);
   const coffee = new THREE.Mesh(new THREE.CircleGeometry(0.715, 96).rotateX(-Math.PI / 2), coffeeMat);
-  coffee.position.y = 0.02 + 2.05;
+  coffee.position.y = 0.05 + 2.08;
   can.add(coffee);
 
   // Steam from the coffee surface.
   const steamMesh = makeSteam(10, 0.50);
   const steamMat = steamMesh.material;
-  steamMesh.position.set(0, 0.02 + 2.08, 0);
+  steamMesh.position.set(0, 0.05 + 2.11, 0);
   can.add(steamMesh);
 
-  // Contact shadow under the can.
-  addBlob(can, 1.05, 0.55, 0, -0.01, 0, 0.86);
+  // Contact shadow under the davara.
+  addBlob(can, 1.65, 0.5, 0, -0.01, 0, 0.88);
 
   /* Static strong coffee: fixed dark decoction, no slider, no tilt. */
   const targetMix = 0.02;
@@ -587,8 +594,8 @@ function initHero(canvas) {
     mixCur = targetMix;
 
     const e = easeOut(intro);
-    // Upright, still can: no slant, no tilt.
-    can.position.y = (1 - e) * -0.6;
+    // Upright, still can: gentle rise without clipping the base.
+    can.position.y = (1 - e) * -0.25;
     can.rotation.set(0, 0, 0);
     can.scale.setScalar(lerp(0.94, 1, e));
 

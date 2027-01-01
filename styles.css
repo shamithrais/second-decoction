@@ -540,8 +540,8 @@ html.js .gl.js-only { display: block; }
   letter-spacing: -0.012em;
 }
 .bean__price {
-  font-family: var(--serif);
-  font-weight: 800;
+  font-family: var(--sans);
+  font-weight: 700;
   font-size: clamp(1.25rem, 1.05rem + 0.6vw, 1.625rem);
   line-height: 1;
   font-variant-numeric: tabular-nums;
@@ -618,8 +618,8 @@ html.js .gl.js-only { display: block; }
   font-weight: 600;
 }
 .basket__sum {
-  font-family: var(--serif);
-  font-weight: 800;
+  font-family: var(--sans);
+  font-weight: 700;
   font-size: clamp(1.75rem, 1.4rem + 1vw, 2.25rem);
   line-height: 1;
   font-variant-numeric: tabular-nums;
@@ -676,8 +676,8 @@ html.js .gl.js-only { display: block; }
   transform: translateY(-4px);
 }
 .menu__price {
-  font-family: var(--serif);
-  font-weight: 800;
+  font-family: var(--sans);
+  font-weight: 700;
   font-size: clamp(1.25rem, 1.05rem + 0.7vw, 1.625rem);
   line-height: 1;
   font-variant-numeric: tabular-nums;
@@ -691,11 +691,11 @@ html.js .gl.js-only { display: block; }
 .visit { padding-block: clamp(72px, 10vw, 140px); }
 .visit h2 { max-width: 16ch; margin-bottom: clamp(28px, 4vw, 48px); }
 .visit__time {
-  font-family: var(--serif);
-  font-weight: 800;
-  font-size: clamp(2.375rem, 0.85rem + 7.4vw, 6.5rem);
-  line-height: 0.98;
-  letter-spacing: -0.022em;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: clamp(2.375rem, 0.85rem + 7.4vw, 6.25rem);
+  line-height: 1;
+  letter-spacing: -0.025em;
   font-variant-numeric: tabular-nums;
 }
 .visit__to {
