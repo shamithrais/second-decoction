@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="pragma" content="no-cache">
+  <meta http-equiv="expires" content="0">
+  <title>Second Decoction · Filter coffee and fresh beans from Chikkamagaluru</title>
+  <meta name="description" content="Second Decoction is a filter coffee counter in Malleshwaram, Bengaluru. Set how strong you take it, order beans, and find the counter.">
+  <meta name="theme-color" content="#f0e7d6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23381f11'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23f8f5ec'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23381f11'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/besley-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/hero.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="styles.css?v=8">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top">
+
+  <header class="nav">
+    <div class="wrap nav__row">
+      <a class="nav__brand" href="#top">Second Decoction</a>
+      <nav class="nav__links" aria-label="Primary">
+        <span class="nav__pill" aria-hidden="true"></span>
+        <a href="#beans">Beans</a>
+        <a href="#counter">Counter</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="btn btn-blue nav__cta" href="#beans">Order beans</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. Hero: strong filter coffee on the right, caption on the left -->
+    <section class="hero" id="hero" aria-labelledby="hero-title" data-tone="dark" style="--strength: 85%;">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/estate.webp" width="1568" height="672" alt="" decoding="async">
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="wrap hero__inner">
+
+        <div class="hero__copy">
+          <h1 id="hero-title" data-split>How strong do you take it?</h1>
+
+          <p class="hero__lead">Filter coffee and fresh beans from Chikkamagaluru.</p>
+
+          <a class="btn btn-blue hero__cta" href="#beans">Order beans</a>
+        </div>
+
+        <div class="hero__cup">
+          <div class="hero__figure">
+            <img class="hero__photo" src="assets/hero.webp" width="880" height="1100" alt="Frothy filter coffee in a steel tumbler resting on a steel davara" fetchpriority="high" decoding="async">
+            <canvas class="gl gl--hero js-only" aria-hidden="true"></canvas>
+            <div class="steam" aria-hidden="true"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. Method -->
+    <section class="steps" aria-labelledby="steps-title">
+      <div class="wrap steps__grid">
+        <figure class="steps__figure tilt" data-reveal="scale">
+          <img src="assets/filter.webp" width="800" height="800" alt="Brass and steel South Indian coffee filter with dark decoction" decoding="async">
+        </figure>
+        <div class="steps__body">
+          <h2 id="steps-title" data-reveal>Drip first, pour later</h2>
+          <ol class="steps__list">
+            <li data-reveal><span class="steps__num" aria-hidden="true">1</span><span class="steps__text">Spoon the powder.</span></li>
+            <li data-reveal><span class="steps__num" aria-hidden="true">2</span><span class="steps__text">Pour hot water.</span></li>
+            <li data-reveal><span class="steps__num" aria-hidden="true">3</span><span class="steps__text">Wait fifteen minutes.</span></li>
+            <li data-reveal><span class="steps__num" aria-hidden="true">4</span><span class="steps__text">Add boiling milk.</span></li>
+            <li data-reveal><span class="steps__num" aria-hidden="true">5</span><span class="steps__text">Froth between tumbler and davara.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Estate -->
+    <section class="estate" aria-labelledby="estate-title">
+      <div class="wrap">
+        <h2 id="estate-title" data-reveal>Where the beans grow</h2>
+      </div>
+      <div class="estate__frame" data-reveal="scale">
+        <img class="estate__img" src="assets/estate.webp" width="1568" height="672" alt="Coffee bushes with red cherries under tall silver oak trees in morning mist" decoding="async">
+      </div>
+      <div class="wrap">
+        <div class="estate__lines">
+          <p data-reveal>Shade-grown in Chikkamagaluru,<br>under silver oak and mist.</p>
+          <p data-reveal>Picked ripe, dried slow,<br>roasted in small batches.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Beans -->
+    <section class="beans is-dark" id="beans" aria-labelledby="beans-title">
+      <div class="wrap">
+        <div class="beans__head" data-reveal>
+          <h2 id="beans-title">Take some home</h2>
+          <p class="beans__note">All 250 g.</p>
+        </div>
+
+        <div class="beans__layout">
+          <ul class="beans__list">
+            <li class="bean" data-bean="0" data-reveal>
+              <div class="bean__text">
+                <h3 class="bean__name">House blend 80:20 chicory</h3>
+                <p class="bean__price">₹240</p>
+              </div>
+              <div class="bean__qty js-only" role="group" aria-label="House blend 80:20 chicory quantity">
+                <button class="qty-btn" type="button" data-bean="0" data-delta="-1" aria-label="Remove one House blend 80:20 chicory">−</button>
+                <output class="bean__count" data-count="0" aria-live="polite">1</output>
+                <button class="qty-btn" type="button" data-bean="0" data-delta="1" aria-label="Add one House blend 80:20 chicory">+</button>
+              </div>
+            </li>
+            <li class="bean" data-bean="1" data-reveal>
+              <div class="bean__text">
+                <h3 class="bean__name">Pure Arabica</h3>
+                <p class="bean__price">₹380</p>
+              </div>
+              <div class="bean__qty js-only" role="group" aria-label="Pure Arabica quantity">
+                <button class="qty-btn" type="button" data-bean="1" data-delta="-1" aria-label="Remove one Pure Arabica">−</button>
+                <output class="bean__count" data-count="1" aria-live="polite">0</output>
+                <button class="qty-btn" type="button" data-bean="1" data-delta="1" aria-label="Add one Pure Arabica">+</button>
+              </div>
+            </li>
+            <li class="bean" data-bean="2" data-reveal>
+              <div class="bean__text">
+                <h3 class="bean__name">Peaberry</h3>
+                <p class="bean__price">₹420</p>
+              </div>
+              <div class="bean__qty js-only" role="group" aria-label="Peaberry quantity">
+                <button class="qty-btn" type="button" data-bean="2" data-delta="-1" aria-label="Remove one Peaberry">−</button>
+                <output class="bean__count" data-count="2" aria-live="polite">0</output>
+                <button class="qty-btn" type="button" data-bean="2" data-delta="1" aria-label="Add one Peaberry">+</button>
+              </div>
+            </li>
+          </ul>
+
+          <div class="beans__side">
+            <div class="bag-stage js-only" aria-hidden="true" data-reveal="scale">
+              <canvas class="gl gl--bag"></canvas>
+            </div>
+
+            <aside class="basket" aria-labelledby="basket-title" data-reveal>
+              <h3 class="basket__title" id="basket-title">Basket</h3>
+              <ul class="basket__lines" id="basketLines"></ul>
+              <p class="basket__empty" id="basketEmpty">Your basket is empty.</p>
+              <p class="basket__total"><span>Total</span><span class="basket__sum" id="basketTotal">₹0</span></p>
+              <button class="btn btn-blue basket__order js-only" id="basketOrder" type="button">Place order</button>
+              <p class="basket__msg" id="basketMsg" role="status" hidden>This is a demo. Nothing was ordered and nothing was sent.</p>
+              <noscript>
+                <p class="basket__msg">The basket needs JavaScript. Prices are shown, but you cannot order.</p>
+              </noscript>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Counter -->
+    <section class="counter" id="counter" aria-labelledby="counter-title">
+      <div class="wrap counter__grid">
+        <figure class="counter__figure tilt" data-reveal="scale">
+          <img src="assets/counter.webp" width="1200" height="800" alt="A man pouring coffee from a steel vessel into a steel tumbler at a tiled counter" decoding="async">
+        </figure>
+        <div class="counter__body">
+          <h2 id="counter-title" data-reveal>Stand at the counter</h2>
+          <ul class="menu">
+            <li data-reveal><span class="menu__name">Filter coffee</span><span class="menu__dots" aria-hidden="true"></span><span class="menu__price">₹40</span></li>
+            <li data-reveal><span class="menu__name">Black decoction</span><span class="menu__dots" aria-hidden="true"></span><span class="menu__price">₹35</span></li>
+            <li data-reveal><span class="menu__name">Mysore pak</span><span class="menu__dots" aria-hidden="true"></span><span class="menu__price">₹60</span></li>
+            <li data-reveal><span class="menu__name">Benne biscuit</span><span class="menu__dots" aria-hidden="true"></span><span class="menu__price">₹25</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Visit -->
+    <section class="visit is-dark" id="visit" aria-labelledby="visit-title">
+      <div class="wrap">
+        <h2 id="visit-title" data-reveal>Open before your first meeting</h2>
+        <p class="visit__time" data-reveal>6.30 am <span class="visit__to">to</span> 8 pm</p>
+        <p class="visit__place" data-reveal>Malleshwaram</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <p class="footer__brand">Second Decoction</p>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#beans">Beans</a>
+        <a href="#counter">Counter</a>
+        <a href="#visit">Visit</a>
+      </nav>
+    </div>
+    <div class="wrap">
+      <p class="footer__legal">A demo website by BLACKMAN, blackman.in. Names, prices and details are examples.</p>
+    </div>
+  </footer>
+
+  <script src="app.js?v=7" defer></script>
+  <script type="module" src="three-scenes.js?v=14"></script>
+</body>
+</html>
